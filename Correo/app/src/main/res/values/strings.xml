@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Correo</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="de">De</string>
+    <string name="para">Para</string>
+    <string name="asunto">Asunto</string>
+</resources>
